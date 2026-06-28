@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>page layout</title>
+</head>
+<body class="bg-grey-100">
+
+<div class="max-w-7xl mx-auto bg-white min-h-screen p-8 relative overflow-hidden">
+
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center mb-12 relative ">
+        <h1 class="text-3xl font-bold">
+            <span class="text-orange-500">MARS</span>EXPLORER
+        </h1>
+
+        <div class="flex items-center gap-10">
+            <a href="#">Home</a>
+            <a href="#">Adventure</a>
+            <a href="#">Featured News</a>
+
+            <button class="bg-black text-white  rounded-full hover:bg-red-500 px-6 py-2">
+                Join Us
+            </button>
+        </div>
+    </nav>
+
+    <!-- Heading -->
+    <section class="mb-10 relative z-10">
+        <h2 class="text-5xl font-bold mb-4">Featured News</h2>
+        <p class="text-gray-600 max-w-2xl">
+            Stay informed with our comprehensive news portal,
+            delivering top stories, insights and global coverage.
+        </p>
+    </section>
+
+    <!-- News Grid -->
+    <section class="grid grid-cols-12 gap-5 relative ">
+
+        <!-- Large Card -->
+        <div class="col-span-6 relative rounded-3xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=1200"
+                class="w-full h-full object-cover">
+
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+
+            <div class="absolute bottom-6 left-6 text-white">
+                <p class="mb-2">4 min read</p>
+                <h3 class="text-3xl font-bold">
+                    The universe at your fingertips.
+                </h3>
+            </div>
+        </div>
+
+        <!-- Middle Card -->
+        <div class="col-span-3 relative rounded-3xl overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1200"
+                class="w-full h-full object-cover">
+
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+
+            <div class="absolute bottom-6 left-6 text-white">
+                <p>8 min read</p>
+                <h3 class="text-2xl font-bold">
+                    Scorching Seven Planet System
+                </h3>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-span-3 flex flex-col gap-5">
+
+            <div class="relative rounded-3xl overflow-hidden h-56">
+                <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=1200"
+                    class="w-full h-full object-cover">
+
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p>6 min read</p>
+                    <h3 class="text-xl font-bold">
+                        Human Settlement on Mars
+                    </h3>
+                </div>
+            </div>
+
+            <div class="relative rounded-3xl overflow-hidden h-56">
+                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200"
+                    class="w-full h-full object-cover">
+
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+
+                <div class="absolute bottom-4 left-4 text-white">
+                    <p>4 min read</p>
+                    <h3 class="text-xl font-bold">
+                        Tickets for Trips to Mars
+                    </h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Bottom News List -->
+    <section class="grid grid-cols-4 gap-8 mt-12 relative z-10">
+
+        <div class="flex items-center gap-4">
+            <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=200"
+                class="w-16 h-16 rounded-full object-cover">
+
+            <div>
+                <p class="text-sm">4 min read</p>
+                <h4 class="font-bold">New Schools and Communities</h4>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <img src="https://images.unsplash.com/photo-1516849841032-87cbac4d88f7?w=200"
+                class="w-16 h-16 rounded-full object-cover">
+
+            <div>
+                <p class="text-sm">6 min read</p>
+                <h4 class="font-bold">Mars Colony Operational Soon</h4>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=200"
+                class="w-16 h-16 rounded-full object-cover">
+
+            <div>
+                <p class="text-sm">4 min read</p>
+                <h4 class="font-bold">Mission to Europa Planned</h4>
+            </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=200"
+                class="w-16 h-16 rounded-full object-cover">
+
+            <div>
+                <p class="text-sm">6 min read</p>
+                <h4 class="font-bold">Funding Boost from Consortium</h4>
+            </div>
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>
